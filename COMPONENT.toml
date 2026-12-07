@@ -3,3 +3,9 @@ name = "SigmaOS-imgui"
 version = "0.1.0"
 category = "platform"
 description = "Dear ImGui immediate-mode GUI integration for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-desktop-app-platform"
+date = "2026-12-07"
+note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-desktop-app-platform (working implementation); repo archived (reversible via unarchive)."
