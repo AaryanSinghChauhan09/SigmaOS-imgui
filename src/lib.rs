@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! Dear ImGui immediate-mode GUI integration for SigmaOS
+
+/// ImGui domain model: imgui.ini persistence format.
+pub mod imgui;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
