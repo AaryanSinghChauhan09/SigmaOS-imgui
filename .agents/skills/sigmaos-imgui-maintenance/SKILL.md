@@ -1,6 +1,6 @@
 ---
 name: sigmaos-imgui-maintenance
-description: Maintain SigmaOS-imgui (system): Dear ImGui immediate-mode GUI integration for SigmaOS
+description: "Maintain SigmaOS-imgui (system): Dear ImGui immediate-mode GUI integration for SigmaOS"
 ---
 
 # SigmaOS-imgui Maintenance & Parity Skill
